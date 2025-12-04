@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      padding: 1rem 2rem;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00adb5;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      background: #7bbaf6;
+      padding: 0 1rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+
+    section {
+      padding: 4rem 2rem;
+    }
+
+    #projects h2,
+    #about h2,
+    #contact h2 {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .project-card {
+      padding: 1.5rem;
+      background: #79ecd5;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      background: #111;
+      color: #ffffff;
+      text-align: center;
+      padding: 1.5rem 0;
+      margin-top: 2rem;
+    }
+
+    /* Responsive Nav */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+      nav a {
+        margin: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">My Portfolio</div>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h1>Hello, I'm a Ashish Suman</h1>
+    <p>Welcome to my personal portfolio website. I build modern and responsive web applications.</p>
+  </section>
+
+  <section id="projects">
+    <h2 >Projects</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>Project One</h3>
+        <p>I built a fully interactive quiz app using HTML, CSS, and vanilla JavaScript. 
+           It features dynamic question rendering, instant feedback, progress tracking, high-score saving with localStorage, and support for importing custom questions via JSON.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project Two</h3>
+        <p>I built a real-time chat application using WebSockets along with Vue.js/React.js.
+            The chat supports instant messaging, a clean responsive UI, and message history. 
+            This project was completed as part of my CODTECH internship, where I received a completion certificate.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project Three</h3>
+        <p>I created a basic portfolio website using HTML and CSS to showcase my projects. 
+           It includes a responsive single-page layout with simple navigation links. 
+           This project was completed during my CODTECH internship, where I received a completion certificate.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="max-width: 700px; margin: auto; text-align: center; background-color: #8eefef;">I am a passionate developer skilled in creating responsive and dynamic websites using modern web technologies. I love to bring ideas to life through code.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align: center; background-color: #8eefef;">Email: ashishsuman880@mail.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
